@@ -1,0 +1,84 @@
+/*
+ * Admin theme. `aodo-admin` is on <body> while an admin panel is open, so dialogs and popovers rendered in portals get
+ * it too. Colours and type are the app's defaults (Poppins, standard Tailwind ramps), as in the Hungryman admin.
+ */
+
+/* Smaller admin type: `admin-compact` is on <html> while an admin panel is open. Only text size changes. */
+html.admin-compact {
+  --admin-text-scale: 0.9;
+  --text-xs: calc(0.75rem * var(--admin-text-scale));
+  --text-sm: calc(0.875rem * var(--admin-text-scale));
+  --text-base: calc(1rem * var(--admin-text-scale));
+  --text-lg: calc(1.125rem * var(--admin-text-scale));
+  --text-xl: calc(1.25rem * var(--admin-text-scale));
+  --text-2xl: calc(1.5rem * var(--admin-text-scale));
+  --text-3xl: calc(1.875rem * var(--admin-text-scale));
+  --text-4xl: calc(2.25rem * var(--admin-text-scale));
+  --text-5xl: calc(3rem * var(--admin-text-scale));
+}
+
+html.admin-compact body {
+  font-size: calc(1rem * var(--admin-text-scale));
+}
+
+/*
+ * `transition-all` is used on ~380 elements across the pages. Limit it to what may animate: colour, opacity, shadow
+ * and transform. Width, height and position change at once instead of animating (they stutter on slow devices).
+ */
+body.aodo-admin .transition-all {
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, translate, scale, rotate;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Figures line up in columns everywhere in the panel. */
+body.aodo-admin table,
+body.aodo-admin .tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.aodo-admin *,
+  body.aodo-admin *::before,
+  body.aodo-admin *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/*
+ * Thin scrollbars everywhere in the panel: a graphite thumb on no track. :where() keeps this at zero specificity, so
+ * any element that hides its scrollbar (scrollbar-hide, hide-scrollbar, no-scrollbar) still wins. Browsers that
+ * support scrollbar-width (Chrome 121+, Firefox, Safari 18.2+) use it and ignore the ::-webkit-scrollbar rules below;
+ * those are the fallback for older WebKit.
+ */
+:where(body.aodo-admin, body.aodo-admin *) {
+  scrollbar-width: thin;
+  scrollbar-color: #d4d4d8 transparent;
+}
+
+@supports not (scrollbar-width: thin) {
+  body.aodo-admin ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  body.aodo-admin ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  body.aodo-admin ::-webkit-scrollbar-thumb {
+    background: #d4d4d8;
+    border-radius: 999px;
+  }
+  body.aodo-admin ::-webkit-scrollbar-thumb:hover {
+    background: #a1a1aa;
+  }
+}
+
+/* Used across the admin pages but never defined for them: hides the bar, keeps the scroll. */
+body.aodo-admin .no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+body.aodo-admin .no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

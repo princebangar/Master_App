@@ -1,0 +1,20 @@
+{
+  "ac-service": ["air conditioner technician cleaning", "split air conditioner indoor unit repair", "air conditioner maintenance"],
+  "ac-gas": ["air conditioner refrigerant gauge manifold", "air conditioner technician gas charging", "air conditioner outdoor unit service"],
+  "ac-install": ["air conditioner installation technician wall", "split AC installation", "air conditioner outdoor unit installed"],
+  "clean-home": ["house cleaning cleaner vacuum living room", "professional home cleaning", "cleaning lady mopping floor"],
+  "clean-kitchen": ["kitchen cleaning wiping counter", "cleaning kitchen stove", "kitchen sink cleaning gloves"],
+  "clean-bath": ["bathroom cleaning toilet cleaner gloves", "cleaning bathroom tiles", "clean bathroom interior"],
+  "plumb-tap": ["plumber repairing tap faucet", "faucet repair wrench", "plumber kitchen sink pipe"],
+  "plumb-drain": ["plumber unclogging drain", "drain snake plumbing", "plumber sink pipe repair"],
+  "plumb-tank": ["water tank cleaning roof", "overhead water tank rooftop", "water storage tank cleaning"],
+  "elec-fan": ["ceiling fan installation electrician", "electrician ceiling fan repair", "ceiling fan"],
+  "elec-switch": ["electrician replacing wall switch socket", "electrical switch socket installation", "electrician wiring switchboard"],
+  "elec-wiring": ["electrician checking circuit breaker panel", "electrician multimeter testing wiring", "electrical distribution board electrician"],
+  "app-washer": ["washing machine repair technician", "washing machine repairman", "front load washing machine repair"],
+  "app-fridge": ["refrigerator repair technician", "fridge repair appliance technician", "refrigerator service"],
+  "app-microwave": ["microwave oven repair", "microwave oven technician", "microwave oven kitchen"],
+  "salon-hair": ["barber haircut men", "hairdresser cutting hair scissors", "men haircut salon"],
+  "salon-facial": ["facial treatment spa face mask", "woman facial cleansing beautician", "beauty facial skin care treatment"],
+  "salon-mani": ["manicure nail polish salon", "pedicure salon feet", "manicurist nails"]
+}

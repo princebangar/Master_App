@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#eef0f4;font-family:Inter,Arial,sans-serif;padding:40px 48px}
+h1{font-size:30px;margin:0 0 6px;color:#16181d} p.sub{margin:0 0 30px;color:#5b6170;font-size:16px}
+.row{display:flex;gap:36px;margin-bottom:46px} .lab{font-weight:700;color:#16181d;margin:0 0 10px;font-size:17px}.lab span{font-weight:400;color:#7a808c;font-size:14px}
+.phone{width:300px;height:620px;border-radius:44px;background:#0b0c10;padding:10px;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+.scr{width:100%;height:100%;border-radius:36px;overflow:hidden;background:#fff;position:relative}
+.hero{position:relative;height:150px;background-size:cover;background-position:center}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,0) 45%,rgba(0,0,0,0) 60%,rgba(0,0,0,.35))}
+.hdr{position:absolute;z-index:2;left:16px;right:16px;top:30px;color:#fff}.hdr b{display:block;font-size:15px}.hdr i{font-style:normal;font-size:11px;opacity:.85}
+.tabs{position:absolute;z-index:2;left:12px;right:12px;bottom:10px;display:flex;gap:6px}.tabs div{flex:1;background:rgba(255,255,255,.22);color:#fff;border-radius:12px;font-size:10px;text-align:center;padding:6px 0}.tabs div.on{background:#fff;color:#f5731f;font-weight:700}
+.body{padding:14px}.sr{height:36px;border-radius:12px;background:#f1f2f5;margin-bottom:14px}.cd{height:90px;border-radius:16px;background:#f6f7f9;margin-bottom:12px}
+.ahero{position:relative;height:250px;background-size:cover;background-position:center}
+.ahero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,0) 40%)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:30px;background:#fff;border-radius:50% 50% 0 0/100% 100% 0 0}
+.back{position:absolute;top:30px;left:14px;width:32px;height:32px;border-radius:16px;background:rgba(255,255,255,.25)}
+.form{padding:10px 22px}.form h3{margin:0 0 4px;font-size:22px;color:#16181d}.form small{color:#7a808c}.in{height:46px;border-radius:14px;border:1.5px solid #e2e4ea;margin:18px 0 14px}.otp{display:flex;gap:10px;margin:18px 0}.otp div{flex:1;height:52px;border:1.5px solid #e2e4ea;border-radius:12px}.btn{height:48px;border-radius:24px;background:linear-gradient(90deg,#ff8a3d,#f5731f)}
+</style></head><body>
+<h1>Customer app pictures: how they look in the app</h1>
+<p class="sub">Each file is 1440 × 900 px. The home tabs show a wide strip from the middle, and the sign-in screens darken the top.</p>
+<div class="row" id="home"></div><div class="row" id="auth"></div>
+<script>
+const home=[['food','Food tab picture','Food'],['rides','Rides tab picture','Rides'],['dailyneeds','Dailyneeds tab picture','Dailyneeds']];
+home.forEach(([f,l,t])=>document.getElementById('home').insertAdjacentHTML('beforeend',`<div><p class="lab">${l} <span>${f}.png</span></p><div class="phone"><div class="scr"><div class="hero" style="background-image:url(${f}.png)"><div class="hdr"><b>Deliver to Home</b><i>Vijay Nagar, Indore</i></div><div class="tabs">${['Food','Rides','Dailyneeds'].map(x=>`<div class="${x===t?'on':''}">${x}</div>`).join('')}</div></div><div class="body"><div class="sr"></div><div class="cd"></div><div class="cd"></div><div class="cd"></div></div></div></div></div>`));
+const auth=[['login','Log in picture','Log in','Enter your mobile number',0],['signup','Sign up picture','Create account','Food, rides and groceries in one app',0],['verify','Verify OTP picture','Enter the code','Sent to +91 98••• ••210',1]];
+auth.forEach(([f,l,h,s,o])=>document.getElementById('auth').insertAdjacentHTML('beforeend',`<div><p class="lab">${l} <span>${f}.png</span></p><div class="phone"><div class="scr"><div class="ahero" style="background-image:url(${f}.png)"><div class="back"></div><div class="wave"></div></div><div class="form"><h3>${h}</h3><small>${s}</small>${o?'<div class="otp"><div></div><div></div><div></div><div></div></div>':'<div class="in"></div>'}<div class="btn"></div></div></div></div></div>`));
+</script></body></html>

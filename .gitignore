@@ -1,0 +1,30 @@
+config.bat
+node_modules
+
+# secrets and local env
+!.env.example
+*.keystore
+!debug.keystore
+*.jks
+# the upload keystores are kept in git; nothing else in that folder (never a password file)
+keystores/*
+!keystores/README.md
+!keystores/*.jks
+
+# local data, logs, builds
+Backend-v2/uploads/
+*.log
+*.err
+build/
+.gradle/
+dist/
+*.apk
+*.aab
+
+# large local media and crawls
+*.mp4
+scripts/admin-crawl/
+scripts/taxi-video/
+
+# release builds for the Play Store, kept only on this machine
+releases/

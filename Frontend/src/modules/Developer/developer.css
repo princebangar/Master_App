@@ -1,0 +1,21 @@
+/* Same smaller type as the Hungryman admin: only while the developer panel is open. */
+html.developer-compact {
+  --developer-text-scale: 0.9;
+  --text-xs: calc(0.75rem * var(--developer-text-scale));
+  --text-sm: calc(0.875rem * var(--developer-text-scale));
+  --text-base: calc(1rem * var(--developer-text-scale));
+  --text-lg: calc(1.125rem * var(--developer-text-scale));
+  --text-xl: calc(1.25rem * var(--developer-text-scale));
+  --text-2xl: calc(1.5rem * var(--developer-text-scale));
+  --text-3xl: calc(1.875rem * var(--developer-text-scale));
+}
+
+html.developer-compact body {
+  font-size: calc(1rem * var(--developer-text-scale));
+}
+
+.developer-sidebar-scroll {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) rgba(17, 24, 39, 0.4);
+}

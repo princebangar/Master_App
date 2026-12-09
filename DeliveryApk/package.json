@@ -1,0 +1,47 @@
+{
+  "name": "DeliveryPartnerApp",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android --port 8082",
+    "ios": "react-native run-ios",
+    "start": "node init && react-native start --port 8082",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^3.1.1",
+    "@react-native-community/geolocation": "^3.4.0",
+    "@react-native-firebase/app": "^27.1.0",
+    "@react-native-firebase/messaging": "^27.1.0",
+    "@react-native/new-app-screen": "0.88.0",
+    "@react-navigation/bottom-tabs": "^7.21.0",
+    "@react-navigation/native": "^7.5.1",
+    "@react-navigation/native-stack": "^7.21.0",
+    "lucide-react-native": "^1.62.0",
+    "qrcode-generator": "^1.4.4",
+    "react": "19.3.0",
+    "react-native": "0.88.0",
+    "react-native-camera-kit": "^18.0.1",
+    "react-native-device-info": "^10.3.0",
+    "react-native-gesture-handler": "^3.4.0",
+    "react-native-image-picker": "^8.3.0",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-paper": "^5.15.4",
+    "react-native-reanimated": "^4.7.1",
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-screens": "^4.30.0",
+    "react-native-svg": "^15.16.0",
+    "react-native-webview": "^14.0.1",
+    "react-native-worklets": "^0.13.1",
+    "sp-react-native-in-app-updates": "2.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.3",
+    "@babel/runtime": "^7.25.0",
+    "@react-native-community/cli": "20.2.0",
+    "@react-native-community/cli-platform-android": "20.2.0",
+    "@react-native/babel-preset": "0.88.0",
+    "@react-native/metro-config": "0.88.0"
+  }
+}

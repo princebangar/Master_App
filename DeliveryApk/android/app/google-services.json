@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "456937872211",
+    "project_id": "aodo-0011",
+    "storage_bucket": "aodo-0011.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456937872211:android:d0fb6adebacda23504dfa6",
+        "android_client_info": {
+          "package_name": "in.aodo.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU-EgrIORYN1prepqnhxA9KLhaXorIzTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456937872211:android:d142b39ed0fe652b04dfa6",
+        "android_client_info": {
+          "package_name": "in.aodo.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU-EgrIORYN1prepqnhxA9KLhaXorIzTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456937872211:android:944ebdf632584a7204dfa6",
+        "android_client_info": {
+          "package_name": "in.aodo.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU-EgrIORYN1prepqnhxA9KLhaXorIzTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

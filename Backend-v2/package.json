@@ -1,0 +1,54 @@
+{
+  "name": "superapp-backend-v2",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "SuperApp backend: modular monolith (platform / core / engines / verticals)",
+  "main": "apps/api/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node init && node apps/api/server.js",
+    "dev": "node init && node apps/api/server.js",
+    "dev:watch": "node init && node --watch apps/api/server.js",
+    "worker": "node apps/worker/index.js",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "admin:developer": "node scripts/setDeveloperAdmin.js",
+    "seed:developer": "node scripts/seedDeveloper.js",
+    "env:to-db": "node scripts/migrateEnvToDb.js",
+    "payments:drop-legacy": "node scripts/dropLegacyPaymentCollections.js",
+    "seed:restaurants": "node scripts/seedRestaurants.js",
+    "seed:menu": "node scripts/seedMenu.js",
+    "seed:outlets": "node scripts/seedOutlets.js",
+    "seed:orders": "node scripts/seedOrders.js",
+    "seed:zones": "node scripts/seedZones.js",
+    "seed:taxi": "node scripts/seedTaxi.js",
+    "assets:collect": "node scripts/collectSeedAssets.js",
+    "test": "node --import ./tests/setup.js --test --test-reporter=spec \"src/**/__tests__/*.test.js\" \"tests/**/*.test.js\""
+  },
+  "dependencies": {
+    "@socket.io/redis-adapter": "^8.3.0",
+    "compression": "^1.8.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.5.1",
+    "firebase-admin": "^14.5.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongo-sanitize": "^1.1.0",
+    "mongoose": "^8.4.1",
+    "rate-limit-redis": "^4.3.1",
+    "razorpay": "^2.9.8",
+    "redis": "^4.6.14",
+    "sharp": "^0.35.5",
+    "socket.io": "^4.8.4",
+    "xss-clean": "^0.1.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.4.3",
+    "socket.io-client": "^4.8.4"
+  }
+}

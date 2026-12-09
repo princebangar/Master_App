@@ -1,0 +1,11 @@
+﻿node_modules/
+# real settings and secrets never go to git; only the example is tracked
+.env
+.env.*
+!.env.example
+uploads/
+*.log
+
+# Firebase service account and other key files
+.secrets/
+.devmem-uri
