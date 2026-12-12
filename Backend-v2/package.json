@@ -8,9 +8,9 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node init && node apps/api/server.js",
-    "dev": "node init && node apps/api/server.js",
-    "dev:watch": "node init && node --watch apps/api/server.js",
+    "start": "node apps/api/server.js",
+    "dev": "node apps/api/server.js",
+    "dev:watch": "node --watch apps/api/server.js",
     "worker": "node apps/worker/index.js",
     "seed:admin": "node scripts/seedAdmin.js",
     "admin:developer": "node scripts/setDeveloperAdmin.js",

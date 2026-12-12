@@ -5,7 +5,7 @@
   "scripts": {
     "android": "react-native run-android --port 8082",
     "ios": "react-native run-ios",
-    "start": "node init && react-native start --port 8082",
+    "start": "react-native start --port 8082",
     "test": "jest"
   },
   "dependencies": {
